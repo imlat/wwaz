@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday</title>
+  <meta name="description" content="A soft pastel birthday surprise site." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== SECTION: LOADING OVERLAY ========== -->
+  <div class="loading" id="loading">
+    <div class="spinner"></div>
+    <div style="margin-top:12px;color:#fff;font-weight:600;text-shadow:0 2px 8px rgba(0,0,0,0.4)">Preparing something sweet...</div>
+  </div>
+
+  <!-- ========== SECTION: PARTICLE CANVAS ========== -->
+  <canvas id="particles"></canvas>
+
+  <!-- ========== SECTION: FLOATING DIV ========== -->
+  <div class="floating-div">
+    <img src="flotlol.jfif" alt="Floating decoration" />
+  </div>
+
+  <!-- ========== SECTION: WELCOME OVERLAY ========== -->
+  <div class="welcome-overlay" id="welcome">
+    <div class="welcome-card" role="dialog" aria-modal="true">
+      <div class="welcome-left" id="welcome-first">
+        <pre><div class="typing welcome-text" id="welcomeText">Hii!, welcome to a simple surprise for you, hope you like this
+        </div></pre>
+      </div>
+      <div class="welcome-right">
+        <div class="welcome-subtitle">A gentle surprise</div>
+        <div class="welcome-preview">
+          <img src="perf.jpg" alt="A special welcome surprise" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SECTION: MAIN APP CONTAINER ========== -->
+  <div class="app">
+    
+    <!-- ========== SUBSECTION: HEADER ========== -->
+    <header>
+      <div class="logo">
+        <img class="mark" src="header.jpg" alt="Site header photo" />
+        <div>
+          <div class="site-title">A Little Surprise for You</div>
+          <div style="font-size:12px;color:palevioletred;text-shadow:0 2px 6px rgba(0,0,0,0.3)">I think you will like it...</div>
+        </div>
+      </div>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="nav-menu" aria-label="Main navigation">
+        <div class="music">
+          <button id="playPause" aria-label="Toggle background music" aria-pressed="false">Play Music ♫</button>
+          <button id="chooseSong" class="change-song" type="button" aria-expanded="false" aria-controls="songPicker">Chose song</button>
+          <div class="song-picker" id="songPicker" aria-label="Choose background music">
+            <button class="song-option selected" type="button" data-song="thpbk.mp3" aria-pressed="true">Background song</button>
+            <button class="song-option" type="button" data-song="acc1.mp3" aria-pressed="false">Song 2</button>
+            <button class="song-option" type="button" data-song="cccbk00.mp3" aria-pressed="false">Song 3</button>
+            <button class="song-option" type="button" data-song="acen2.mp3" aria-pressed="false">Song 4</button>
+          </div>
+        </div>
+        <button id="surpriseBtn" aria-haspopup="dialog" class="surprise-open">Click for one last surprise</button>
+      </nav>
+    </header>
+      <audio id="birthdaySong" loop preload="auto" autoplay playsinline></audio>
+      
+    <!-- ========== SUBSECTION: HERO / BIRTHDAY SECTION ========== -->
+    <section class="hero">
+      <div class="birthday-heading" aria-label="Happy Birthday Azra">
+        <span class="birthday-kicker">A day made for celebrating</span>
+        <h1 class="title glow birthday-title">Happy Birthday <span>Azra</span></h1>
+        <div class="birthday-cake" aria-hidden="true">🎂</div>
+      </div>
+      <div id="birthdayb" style="max-width:760px;text-align:center;color:aquamarine;text-shadow:0 2px 8px rgba(0,0,0,0.3)">Wishing you a wonderful day — enjoy the surprise!</div>
+    </section>
+
+    <!-- ========== SUBSECTION: MEMORY GALLERY ========== -->
+    <section>
+      <h2 style="margin-top:28px;color:#eedeab;text-shadow:0 2px 8px rgba(0,0,0,0.3)">Memory Gallery </h2>
+      <div class="gallery-box">
+        <div class="gallery" id="gallery">
+          <div class="card nai-placeholder">nai</div>
+          <div class="card nai-placeholder">nai</div>
+          <div class="card nai-placeholder">nai</div>
+          <div class="card nai-placeholder">nai</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SUBSECTION: PERSONAL LETTER ========== -->
+    <section>
+      <h2 style="color:#470474;text-shadow:0 2px 8px rgba(0,0,0,0.3)">A Letter</h2>
+      <div class="letter" id="letter">
+        <p>Dear tiktiki,</p>
+        <p>Happy Birthday! I hope your day is filled with joy and lovely moments.</p>
+        <p>ki obostha... hoito valo asish. Sorry dite ektu deri hoye gelo. Whatever,etake akta gift hisebe nish. R bolar moto kisu mone porse na tai marakha </p>
+        <p text-aligh:right; >Bye</p>
+        <div style="margin-top:24px; display:flex; justify-content:flex-end;">
+          <div style="text-align:center; padding:8px 12px; border:1px solid rgba(255,255,255,0.2); border-radius:10px; background:rgba(255,255,255,0.06);">
+            <p style="margin:0; font-weight:600; color:#e39fa1;">From</p>
+            <p style="margin:4px 0 0; font-weight:600; color:#a82edb;">Sifat</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== SUBSECTION: FEEDBACK (moved below Letter) ========== -->
+    <section class="feedback-section" aria-labelledby="feedbackTitle">
+      <h2 id="feedbackTitle" style="text-align:center;">Let me know the changes you want😎</h2>
+      <div class="feedback-subtitle">Please write your feedback here.</div>
+      <form id="feedbackForm" class="feedback-form" action="https://api.web3forms.com/submit" method="POST">
+
+  <input type="hidden" name="access_key" value="1abd82cf-4c3d-47c8-a828-f15e4c07cc13">
+
+  <input type="hidden" name="subject" value="New Portfolio Feedback">
+
+  <input type="hidden" name="from_name" value="Portfolio Website">
+
+  <textarea
+      name="message"
+      placeholder="Please write your feedback here..."
+      required
+      rows="6"></textarea>
+
+  <button type="submit" id="submitBtn" class="feedback-submit">
+      Submit {Feedback/changes}
+  </button>
+</form>
+      <div id="feedbackStatus" role="status" aria-live="polite"></div>
+    </section>
+    <section class="contact-section">
+      <a href="https://ig.me/m/tokoyo_no.kage" class="messenger-btn" target="_blank" rel="noopener noreferrer">Contact</a>
+    </section>
+
+    <!-- ========== SUBSECTION: FOOTER ========== -->
+    <footer>
+      <p class="last" id="last3">Made with care</p>
+      <p class="last">{A small surprise site}</p>
+      <p id="last2">&copy; 2026</p>
+      <p>&reg; sifatalislam</p>
+    </footer> 
+</div>
+
+  <!-- ========== SECTION: SURPRISE MODAL ========== -->
+  <div class="surprise" id="surprise">
+    <div class="surprise-card">
+      <div class="final-msg" id="finalMsg">Mara kha</div>
+now i c      <div style="margin-top:18px"><button id="closeSurprise" type="button" style="padding:10px 14px;border-radius:12px;border:none;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#111;">Close</button></div>
+    </div>
+  </div>
+
+
+  <div class="birthday-experience" id="birthdayExperience" aria-hidden="true">
+    <div class="celebration-sky" id="celebrationSky" aria-hidden="true"></div>
+    <section class="birthday-card" role="dialog" aria-modal="true" aria-labelledby="birthdayExperienceTitle">
+      <div class="birthday-icon">🎉</div>
+      <h2 id="birthdayExperienceTitle">Happy Birthday! Cut your cake</h2>
+      <p>Enjoy this little celebration — cut the cake to reveal the next surprise.</p>
+      <div class="birthday-cake-area">
+        <h3>🍰 Cake Moment</h3>
+        <div class="premium-cake" id="premiumCake" aria-label="Birthday cake">
+          <span class="cake-knife-premium" id="cakeKnifePremium">🔪</span>
+          <span class="cake-crumbs-premium" id="cakeCrumbsPremium" aria-hidden="true"></span>
+          <span class="cake-piece cake-piece-one"><i></i><b></b></span><span class="cake-piece cake-piece-two"><i></i><b></b></span><span class="cake-piece cake-piece-three"><i></i><b></b></span>
+        </div>
+        <button class="premium-cut-button" id="premiumCutButton" type="button">🎂 Cut the Cake</button>
+      </div>
+    </section>
+    <section class="congrats-card" id="congratsCard" role="dialog" aria-modal="true" aria-hidden="true">
+      <div>🎉 Congratulations! 🎉</div>
+      <p>Enjoy the moment and keep the celebration going.</p>
+      <button id="closeCongrats" type="button">Return</button>
+    </section>
+  </div>
+    <!-- ========== SECTION: LIGHTBOX / GALLERY PREVIEW ========== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <div style="text-align:center">
+      <img id="lightboxImg" src="" alt="Preview">
+      <div class="meta" id="lightboxMeta"></div>
+      <div style="margin-top:12px"><button id="closeLightbox" style="padding:8px 12px;border-radius:10px;border:none;background:linear-gradient(90deg,var(--accent),var(--accent-2));">Close</button></div>
+    </div>
+  </div>
+
+  <!-- ========== SECTION: SCRIPT IMPORTS ========== -->
+
+  <div class="cake-popup" id="cakePopup" aria-hidden="true">
+    <div class="cake-popup-card" role="dialog" aria-modal="true" aria-labelledby="cakePopupTitle">
+      <h2 id="cakePopupTitle">🎉 Again, happy birthday! 🎉</h2>
+      <p>Again Happy Birthday valo thak doya kori... r cake ta kheye nish..</p>
+      <div class="cake-split-stage">
+        <div class="cake-split-cake" id="cakeSplitCake">
+          <div class="cake-split-side left"></div>
+          <div class="cake-split-side right"></div>
+        </div>
+      </div>
+      <button id="closeCakePopup" class="cake-popup-btn">Return</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
